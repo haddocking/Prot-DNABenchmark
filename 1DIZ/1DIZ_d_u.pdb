@@ -1,3 +1,7 @@
+REMARK 999 NRI (1-azaribose abasic-site analogue) replaced by DA, the
+REMARK 999 complement of the opposite base T20. Ring atoms renamed
+REMARK 999 C6'->O4' N1'->C1'; the base atoms are built by HADDOCK.
+REMARK 999 Original file: 1DIZ_d_u_orig.pdb
 ATOM      1  P    DT B   1      -0.356   9.218   1.848  1.00  0.00           P
 ATOM      2  O1P  DT B   1      -0.311  10.489   2.605  1.00  0.00           O
 ATOM      3  O2P  DT B   1      -1.334   9.156   0.740  1.00  0.00           O
@@ -164,17 +168,17 @@ ATOM    163  N1   DA B   8      -0.538  -0.009 -23.609  1.00  0.00           N
 ATOM    164  C2   DA B   8      -1.403   0.995 -23.471  1.00  0.00           C
 ATOM    165  N3   DA B   8      -2.718   0.966 -23.482  1.00  0.00           N
 ATOM    166  C4   DA B   8      -3.167  -0.293 -23.662  1.00  0.00           C
-ATOM    167  P   NRI B   9      -8.877   2.510 -25.152  1.00  0.00           P
-ATOM    168  O1P NRI B   9     -10.072   2.945 -24.395  1.00  0.00           O
-ATOM    169  O2P NRI B   9      -9.120   1.561 -26.260  1.00  0.00           O
-ATOM    170  O5' NRI B   9      -8.094   3.791 -25.705  1.00  0.00           O
-ATOM    171  C5' NRI B   9      -7.132   4.443 -24.854  1.00  0.00           C
-ATOM    172  C4' NRI B   9      -5.883   4.778 -25.645  1.00  0.00           C
-ATOM    173  C6' NRI B   9      -4.919   3.686 -25.648  1.00  0.00           C
-ATOM    174  C3' NRI B   9      -6.097   5.085 -27.127  1.00  0.00           C
-ATOM    175  O3' NRI B   9      -5.197   6.115 -27.518  1.00  0.00           O
-ATOM    176  C2' NRI B   9      -5.704   3.797 -27.850  1.00  0.00           C
-ATOM    177  N1' NRI B   9      -4.491   3.471 -26.984  1.00  0.00           N
+ATOM    167  P    DA B   9      -8.877   2.510 -25.152  1.00  0.00           P
+ATOM    168  O1P  DA B   9     -10.072   2.945 -24.395  1.00  0.00           O
+ATOM    169  O2P  DA B   9      -9.120   1.561 -26.260  1.00  0.00           O
+ATOM    170  O5'  DA B   9      -8.094   3.791 -25.705  1.00  0.00           O
+ATOM    171  C5'  DA B   9      -7.132   4.443 -24.854  1.00  0.00           C
+ATOM    172  C4'  DA B   9      -5.883   4.778 -25.645  1.00  0.00           C
+ATOM    173  O4'  DA B   9      -4.919   3.686 -25.648  1.00  0.00           O
+ATOM    174  C3'  DA B   9      -6.097   5.085 -27.127  1.00  0.00           C
+ATOM    175  O3'  DA B   9      -5.197   6.115 -27.518  1.00  0.00           O
+ATOM    176  C2'  DA B   9      -5.704   3.797 -27.850  1.00  0.00           C
+ATOM    177  C1'  DA B   9      -4.491   3.471 -26.984  1.00  0.00           C
 ATOM    188  P    DT B  10      -5.706   7.249 -28.527  1.00  0.00           P
 ATOM    189  O1P  DT B  10      -6.417   8.303 -27.770  1.00  0.00           O
 ATOM    190  O2P  DT B  10      -6.461   6.623 -29.635  1.00  0.00           O

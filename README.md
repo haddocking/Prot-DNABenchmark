@@ -81,3 +81,13 @@ Each directory contains the following files:
 
 
 **Note** that the processed PDB files have been modified to avoid any overlap in residue numbering (e.g. shifting the number of the second DNA strand). Also, the DNA nomenclature follows a two-letter code (DA, DC, DG, DT) compatible with [HADDOCK3](https://github.com/haddocking/haddock3) and [HADDOCK2.4 web server](https://wenmr.science.uu.nl/haddock2.4/).
+
+**Note** that three targets contain a modified nucleotide for which HADDOCK has no topology. In the processed DNA and target files that contain it (_X_d_b.pdb_, _X_target.pdb_ and, for 1EMH and 1DIZ, _X_d_u.pdb_), the modified nucleotide has been replaced by a standard one (see the REMARK lines at the top of each file). The original files are kept with an _\_orig.pdb_ suffix (e.g. _1EMH_d_u_orig.pdb_). Missing atoms are built by HADDOCK.
+
+| Target | Modified nucleotide | Replaced by |
+|---|---|---|
+| 4KTQ | DOC (2',3'-dideoxycytidine), chain B 12 | DC |
+| 1EMH | P2U (2'-deoxypseudouridine), chain B 4 | DT (base atoms renamed to their uracil positions) |
+| 1DIZ | NRI (1-azaribose abasic-site analogue), chain B 8 (bound) / 9 (unbound) | DT in bound files (opposite A18), DA in _1DIZ_d_u.pdb_ (opposite T20) |
+
+In the bound 1DIZ structure the abasic site is flipped into the active site of the protein, so the base built by HADDOCK clashes with the protein in bound docking.
