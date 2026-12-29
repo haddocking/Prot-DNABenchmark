@@ -1,0 +1,4160 @@
+! 1O3T: protein interface (5A) ACTIVE -> DNA interface (10A) PASSIVE
+!
+assign ( resid 130 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 131 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 132 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 134 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 158 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 159 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 160 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 161 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 162 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 169 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 170 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 171 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 172 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 173 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 174 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 176 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 177 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 191 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 192 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 193 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 328 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 329 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 330 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 331 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 333 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 357 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 358 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 359 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 360 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 361 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 368 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 369 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 370 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 371 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 372 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 373 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 375 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 376 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 379 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 390 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 391 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
+assign ( resid 392 and segid A)
+       (
+        ( resid 2 and segid B)
+     or
+        ( resid 3 and segid B)
+     or
+        ( resid 4 and segid B)
+     or
+        ( resid 5 and segid B)
+     or
+        ( resid 6 and segid B)
+     or
+        ( resid 8 and segid B)
+     or
+        ( resid 9 and segid B)
+     or
+        ( resid 10 and segid B)
+     or
+        ( resid 11 and segid B)
+     or
+        ( resid 12 and segid B)
+     or
+        ( resid 13 and segid B)
+     or
+        ( resid 14 and segid B)
+     or
+        ( resid 15 and segid B)
+     or
+        ( resid 16 and segid B)
+     or
+        ( resid 18 and segid B)
+     or
+        ( resid 19 and segid B)
+     or
+        ( resid 20 and segid B)
+     or
+        ( resid 21 and segid B)
+     or
+        ( resid 22 and segid B)
+     or
+        ( resid 23 and segid B)
+     or
+        ( resid 24 and segid B)
+     or
+        ( resid 25 and segid B)
+     or
+        ( resid 32 and segid B)
+     or
+        ( resid 33 and segid B)
+     or
+        ( resid 34 and segid B)
+     or
+        ( resid 35 and segid B)
+     or
+        ( resid 36 and segid B)
+     or
+        ( resid 37 and segid B)
+     or
+        ( resid 38 and segid B)
+     or
+        ( resid 39 and segid B)
+     or
+        ( resid 40 and segid B)
+     or
+        ( resid 41 and segid B)
+     or
+        ( resid 42 and segid B)
+     or
+        ( resid 43 and segid B)
+     or
+        ( resid 44 and segid B)
+     or
+        ( resid 45 and segid B)
+     or
+        ( resid 46 and segid B)
+     or
+        ( resid 47 and segid B)
+     or
+        ( resid 48 and segid B)
+     or
+        ( resid 49 and segid B)
+     or
+        ( resid 50 and segid B)
+     or
+        ( resid 51 and segid B)
+     or
+        ( resid 52 and segid B)
+     or
+        ( resid 53 and segid B)
+     or
+        ( resid 54 and segid B)
+     or
+        ( resid 55 and segid B)
+     or
+        ( resid 56 and segid B)
+     or
+        ( resid 57 and segid B)
+       )  2.0 2.0 0.0
+!
